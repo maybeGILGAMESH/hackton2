@@ -1,0 +1,33 @@
+# Основные веб-фреймворки
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Обработка изображений
+pillow>=10.0.0
+
+# PyTorch (основной)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# CLIP (правильная установка)
+ftfy
+regex
+# CLIP будет установлен отдельно из GitHub
+
+# FAISS для векторного поиска
+faiss-cpu>=1.7.0
+
+# LangChain
+langchain>=0.0.300
+langchain-core>=0.0.10
+
+# Streamlit для интерфейса
+streamlit>=1.28.0
+
+# HTTP клиент
+requests>=2.31.0
+
+# Дополнительные утилиты
+numpy>=1.24.0
+pathlib2>=2.3.7
